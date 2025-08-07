@@ -1,0 +1,34 @@
+{
+    "target": "http://testphp.vulnweb.com",
+    "findings": {
+        "XSS Scan": [
+            "No XSS vulnerabilities found."
+        ],
+        "SQL Injection": [
+            "http://testphp.vulnweb.com?id=' OR 1=1 --",
+            "http://testphp.vulnweb.com?id=' OR 'a'='a"
+        ],
+        "Open Directories": [
+            "http://testphp.vulnweb.com/admin",
+            "http://testphp.vulnweb.com/images"
+        ],
+        "WHOIS Info": [
+            "{\n  \"domain_name\": \"VULNWEB.COM\",\n  \"registrar\": \"EuroDNS S.A.\",\n  \"registrar_url\": \"http://www.EuroDNS.com\",\n  \"reseller\": null,\n  \"whois_server\": \"whois.eurodns.com\",\n  \"referral_url\": null,\n  \"updated_date\": [\n    \"2025-05-20 08:14:02\",\n    \"2025-05-21 15:16:31\"\n  ],\n  \"creation_date\": [\n    \"2010-06-14 07:50:29\",\n    \"2010-06-14 00:00:00\"\n  ],\n  \"expiration_date\": [\n    \"2026-06-14 07:50:29\",\n    \"2026-06-13 00:00:00\"\n  ],\n  \"name_servers\": [\n    \"NS1.EURODNS.COM\",\n    \"NS2.EURODNS.COM\",\n    \"NS3.EURODNS.COM\",\n    \"NS4.EURODNS.COM\"\n  ],\n  \"status\": [\n    \"clientTransferProhibited https://icann.org/epp#clientTransferProhibited\",\n    \"clientTransferProhibited http://www.icann.org/epp#clientTransferProhibited\"\n  ],\n  \"emails\": [\n    \"legalservices@eurodns.com\",\n    \"administrator@invicti.com\"\n  ],\n  \"dnssec\": \"unsigned\",\n  \"name\": \"Antevski Gjorgji\",\n  \"org\": \"Acunetix Limited\",\n  \"address\": \"Mirabilis Building Level 2, Triq L-Intornjatur\",\n  \"city\": \"Mriehel\",\n  \"state\": null,\n  \"registrant_postal_code\": \"CBD 3050\",\n  \"country\": \"MT\"\n}"
+        ],
+        "Subdomains": [
+            "No subdomains found."
+        ],
+        "Google Dorks": [
+            "Directory Listing:\nhttps://www.google.com/search?q=site%3Ahttp%3A//testphp.vulnweb.com%20intitle%3Aindex.of\n",
+            "PHP Files:\nhttps://www.google.com/search?q=site%3Ahttp%3A//testphp.vulnweb.com%20ext%3Aphp\n",
+            "Login Pages:\nhttps://www.google.com/search?q=site%3Ahttp%3A//testphp.vulnweb.com%20inurl%3Alogin\n",
+            "Exposed Database Files:\nhttps://www.google.com/search?q=site%3Ahttp%3A//testphp.vulnweb.com%20ext%3Asql%20%7C%20ext%3Adbf%20%7C%20ext%3Amdb\n",
+            "Config Files:\nhttps://www.google.com/search?q=site%3Ahttp%3A//testphp.vulnweb.com%20ext%3Axml%20%7C%20ext%3Aconf%20%7C%20ext%3Acnf%20%7C%20ext%3Areg%20%7C%20ext%3Ainf%20%7C%20ext%3Ardp%20%7C%20ext%3Acfg%20%7C%20ext%3Atxt\n",
+            "Backup Files:\nhttps://www.google.com/search?q=site%3Ahttp%3A//testphp.vulnweb.com%20ext%3Abkf%20%7C%20ext%3Abkp%20%7C%20ext%3Abak%20%7C%20ext%3Aold%20%7C%20ext%3Abackup\n",
+            "Log Files:\nhttps://www.google.com/search?q=site%3Ahttp%3A//testphp.vulnweb.com%20ext%3Alog\n",
+            "Sensitive Directories:\nhttps://www.google.com/search?q=site%3Ahttp%3A//testphp.vulnweb.com%20inurl%3A/admin%20%7C%20inurl%3A/login%20%7C%20inurl%3A/phpmyadmin%20%7C%20inurl%3A/webmail\n",
+            "WordPress Admin:\nhttps://www.google.com/search?q=site%3Ahttp%3A//testphp.vulnweb.com%20inurl%3Awp-admin\n",
+            "Exposed Documents:\nhttps://www.google.com/search?q=site%3Ahttp%3A//testphp.vulnweb.com%20ext%3Adoc%20%7C%20ext%3Adocx%20%7C%20ext%3Apdf%20%7C%20ext%3Artf%20%7C%20ext%3Asxw%20%7C%20ext%3Apsw%20%7C%20ext%3Appt\n"
+        ]
+    }
+}

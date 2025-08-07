@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+reportlab
+rich
+tqdm
+colorama
+urllib3
+html5lib
+lxml
