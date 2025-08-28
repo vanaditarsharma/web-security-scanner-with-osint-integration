@@ -8,9 +8,7 @@ This project is a **Python-based Web Vulnerability Scanner** with a simple GUI, 
 - **Cross-Site Scripting (XSS) Detector** (`xss.py`)
 - **Directory Bruteforcer** (`directory_bruteforce.py`)
 - Uses **custom wordlists** for subdomains and directories
-- Clean output and logging using custom `logger.py`
-- Utilities wrapped in a `helper.py` for code reuse
-- GUI frontend (coming soon / under development)
+
 
 ## 📁 Project Structure
 
